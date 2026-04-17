@@ -1,0 +1,465 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    color: inherit;
+    text-decoration: none;
+}
+
+
+.index {
+    margin: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.header {
+    height: 5rem;
+    background-color: rgb(15, 15, 31)
+}
+
+.main {
+    height: 3rem;
+    background-color: #444
+}
+
+.nav {
+    width: 100%;
+    background-color: rgb(15, 15, 31);
+}
+
+.content {
+    height: calc(200vh - 7rem);
+    background-color: #444;
+    overflow: hidden;
+}
+
+.indexF iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.tituloCima {
+    height: 100%;
+    background-color: rgb(15, 15, 31);
+    color: rgb(178, 175, 201);
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.menu {
+    padding: 0.5rem;
+    text-align: center;
+}
+
+.links {
+    color: antiquewhite;
+    font-size: 1.25rem;
+    padding: 0.2dvw;
+    border-radius: 0.5dvw;
+    margin: 0.3dvw;
+}
+
+.links:hover {
+    transition-duration: 600ms;
+    background-color: #5e2d2d;
+}
+
+.TudoH iframe {
+    margin-left: 1rem;
+    margin-right: 0.5rem;
+    margin-top: 1px;
+    min-width: 85%;
+}
+
+.tituloH {
+    display: block;
+    font-size: 1.5rem;
+    color: #f4f7ff;
+    padding: 1rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.descricaoH {
+    display: block;
+    text-align: justify;
+    font-size: 1.2rem;
+    padding: 1rem;
+    color: #f4f7ff;
+    line-height: 1.5;
+}
+
+ul {
+
+    background-color: rgb(15, 15, 31);
+    border-radius: 10px;
+    padding-top: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    width: 45%;
+    min-width: 100%;
+}
+
+.TudoH {
+    padding: 3rem;
+    height: auto;
+    display: contents;
+    justify-content: center;
+    margin: auto;
+}
+
+.logos {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background-color: rgb(15, 15, 31);
+    padding: 10px;
+}
+
+.albums {
+    display: contents;
+    justify-content: space-around;
+    gap: 0.5rem;
+}
+
+.albums iframe {
+    width: 90%;
+    min-width: 90%;
+    margin-left: 2dvw;
+    margin-right: 2dvw;
+    margin-top: 3dvw;
+}
+
+.tituloA {
+    display: block;
+    font-size: 1.5rem;
+    color: #f4f7ff;
+    padding: 1rem;
+    text-align: center;
+    font-weight: 600;
+}
+
+.botaoLogo {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgb(24, 24, 43);
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.botaoLogo svg {
+    width: 18px;
+    height: 18px;
+}
+
+.botaoLogo :hover {
+    transform: scale(1.3);
+    color: rgb(55, 55, 202);
+    transition-duration: 600ms;
+}
+
+/* inicio a partir daqui */
+
+.headerIndex {
+    height: 5rem;
+    background-color: rgb(95, 95, 116);
+}
+
+.TtituloIndex {
+    overflow: hidden;
+}
+
+.tituloIndex {
+    display: block;
+    font-size: 3rem;
+    color: #11fa11fb;
+    padding: 1rem;
+    text-align: center;
+    font-weight: 600;
+    animation: slideIn 3s ease-out forwards;
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.index {
+    height: calc(100vh - 5rem);
+    background-color: rgb(95, 95, 116);
+}
+
+h2 {
+    font-family: Tahoma;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 0;
+    margin: 0;
+    color: #201e1e;
+}
+
+.card img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    margin:6;
+    padding: 2;
+    border-radius: 10px;
+}
+
+.card {
+    background: rgb(21, 190, 30);
+    border-radius: 10px;
+    float: left;
+    width: 43%;
+    max-width: 18rem;
+    padding: 6px;
+    margin: 12px;
+    margin-left: 0.8rem;
+    height: auto;
+}
+
+.card a {
+    margin-top: 2rem;
+    display: block;
+    justify-content: center;
+    background-color: #444;
+    border-radius: 10px;
+    padding: 0.3rem;
+}
+.card:hover {
+    transform: scale(1.03);
+    transition-duration: 1s;
+}
+
+.card a:hover {
+    background-color: #292828;
+}
+
+/* a partir daqui Twice*/
+
+.header1{
+    height: 5rem;
+    background-color: rgb(7, 6, 5);
+}
+
+.tituloCima1 {
+    height: 100%;
+    background-color: rgb(7, 6, 5);
+    color: rgb(255,0,144);
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav1 {
+    width: 100%;
+    background-color: rgb(7, 6, 5);
+}
+
+.lista1 {
+
+    background-color: rgb(247, 15, 146);
+    border-radius: 10px;
+    padding-top: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    width: 45%;
+    min-width: 100%;
+}
+
+.logos1 {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background-color: rgb(231, 22, 179);
+    padding: 10px;
+}
+
+
+.botaoLogo1 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgb(197, 12, 151);
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.botaoLogo1 svg {
+    width: 18px;
+    height: 18px;
+}
+
+.botaoLogo1 :hover {
+    transform: scale(1.3);
+    color: rgb(234, 0, 255);
+    transition-duration: 600ms;
+}
+
+/* a partir daqui Bruno Mars*/
+
+
+.header2{
+    height: 5rem;
+    background-color: rgb(7, 6, 5);
+}
+
+.tituloCima2 {
+    height: 100%;
+    background-color: rgb(7, 6, 5);
+    color: rgb(141,21,21);
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav2 {
+    width: 100%;
+    background-color: rgb(7, 6, 5);
+}
+
+.lista2 {
+
+    background-color: rgb(141,21,21);
+    border-radius: 10px;
+    padding-top: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    width: 45%;
+    min-width: 100%;
+}
+
+.logos2 {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background-color: rgb(141,21,21);
+    padding: 10px;
+}
+
+
+.botaoLogo2 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgb(110, 18, 18);
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.botaoLogo2 svg {
+    width: 18px;
+    height: 18px;
+}
+
+.botaoLogo2 :hover {
+    transform: scale(1.3);
+    color: rgb(141,21,21);
+    transition-duration: 600ms;
+}
+
+/* a partir daqui Gorillaz*/
+
+
+.header3{
+    height: 5rem;
+    background-color: rgb(7, 6, 5);
+}
+
+.tituloCima3{
+    height: 100%;
+    background-color: rgb(7, 6, 5);
+    color: rgb(20, 109, 8);
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.nav3 {
+    width: 100%;
+    background-color: rgb(7, 6, 5);
+}
+
+.lista3 {
+
+    background-color: rgb(20, 109, 8);
+    border-radius: 10px;
+    padding-top: 0.5rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    width: 45%;
+    min-width: 100%;
+}
+
+.logos3 {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    background-color: rgb(20, 109, 8);
+    padding: 10px;
+}
+
+
+.botaoLogo3 {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background-color: rgb(17, 99, 6);
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.botaoLogo3 svg {
+    width: 18px;
+    height: 18px;
+}
+
+.botaoLogo3 :hover {
+    transform: scale(1.3);
+    color: rgb(20, 109, 8);
+    transition-duration: 600ms;
+}
